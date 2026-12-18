@@ -1,0 +1,4 @@
+# Backup creati dall'installer se lo provi dentro questa cartella
+*.skullhack.bak
+Thumbs.db
+desktop.ini
